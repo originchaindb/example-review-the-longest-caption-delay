@@ -1,0 +1,17 @@
+[
+  {
+    "id": "A",
+    "voice_ms": 1000,
+    "caption_ms": 1120
+  },
+  {
+    "id": "B",
+    "voice_ms": 4100,
+    "caption_ms": 4980
+  },
+  {
+    "id": "C",
+    "voice_ms": 6000,
+    "caption_ms": 5900
+  }
+]
