@@ -1,6 +1,6 @@
 # Review the longest caption delay
 
-**Streaming subtitles** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#4008) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#review-the-longest-caption-delay)
+**Streaming subtitles** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#4008)
 
 **Can subtitles arrive too early as well as too late?** A video team checks an automatic caption track. A negative delay means the words appeared before the speaker. Either direction can be distracting.
 
